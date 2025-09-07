@@ -1,0 +1,90 @@
+
+
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Tabel Berwarna</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #918cbd;
+        }
+
+        h1 {
+            color: #030101;
+        }
+
+        table {
+            width: 80%;
+            border-collapse: collapse;
+            margin: 10px 0;
+            box-shadow: 0 1px 10px rgba(0, 0, 0, 0.1);
+            background-color: #db3784;
+        }
+
+        th, td {
+            padding: 12px 20px;
+            border: 1px solid #7a1919;
+            text-align: left;
+        }
+
+        th {
+            background-color: #9491c4;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        tr:hover {
+            background-color: #d1e7dd;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Tabel Border</h1>
+    <table>
+        <thead>
+            <tr>
+                <td rowspan=2>No</td>
+                <td colspan=2>Jenis Kelamin</td>
+                <td rowspan=2>Nama</td>
+            </tr>
+                <td>L</td>
+                <td>P</td>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>L</td>
+                <td></td>
+                <td>Budi</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>
+                <td>P</td>
+                </td>
+                <td>Selfyta</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>
+                <td>P</td>
+                </td>
+                <td>Aisyah</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>L</td>
+                <td></td>
+                <td>Ahmad</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
